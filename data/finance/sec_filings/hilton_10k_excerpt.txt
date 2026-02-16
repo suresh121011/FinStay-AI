@@ -1,0 +1,56 @@
+HILTON WORLDWIDE HOLDINGS INC — FORM 10-K ANNUAL REPORT (Fiscal Year 2024)
+
+ITEM 1. BUSINESS
+
+Hilton Worldwide Holdings Inc. ("Hilton") is a leading global hospitality company with a portfolio of 22 world-class brands comprising approximately 7,600 properties and over 1.2 million rooms in 126 countries and territories. Our brands include Waldorf Astoria Hotels & Resorts, Conrad Hotels & Resorts, Hilton Hotels & Resorts, DoubleTree by Hilton, Embassy Suites by Hilton, Hampton by Hilton, and Hilton Garden Inn.
+
+Business Model:
+Hilton primarily operates under management and franchise agreements. Approximately 99% of our rooms are managed or franchised, reflecting our asset-light business model. This model requires minimal capital investment while generating recurring fee-based revenues.
+
+Revenue Breakdown (FY2024):
+- Franchise and Licensing Fees: $2.9 billion (45%)
+- Management Fees: $1.2 billion (19%)
+- Owned and Leased Hotels: $0.8 billion (12%)
+- Other Revenue: $1.5 billion (24%)
+- Total Revenue: $6.4 billion
+
+ITEM 1A. RISK FACTORS
+
+Labor Market Challenges:
+The hospitality industry faces persistent labor shortages, particularly in housekeeping, food service, and front desk operations. Wage inflation has increased operating costs by approximately 8-12% across our managed properties. We are investing in automation and AI-powered guest services to mitigate labor constraints.
+
+Interest Rate Sensitivity:
+As of December 31, 2024, we had approximately $10.2 billion in total debt. Rising interest rates increase our borrowing costs and may discourage new hotel development, potentially slowing our pipeline growth.
+
+Climate and Sustainability Risk:
+Physical risks from climate change, including extreme weather events and rising sea levels, could adversely impact properties in coastal and tropical locations. We have committed to reducing our environmental footprint by 50% by 2030 through our Travel with Purpose ESG program.
+
+ITEM 6. SELECTED FINANCIAL DATA
+
+| Metric | FY2024 | FY2023 | FY2022 |
+|--------|--------|--------|--------|
+| Total Revenue | $6.4B | $6.0B | $5.5B |
+| Adjusted EBITDA | $3.4B | $3.1B | $2.7B |
+| Net Income | $1.6B | $1.4B | $1.2B |
+| EPS (Diluted) | $6.12 | $5.38 | $4.52 |
+| System-wide RevPAR | $108.40 | $101.60 | $93.80 |
+| Total Rooms | 1,200,000 | 1,140,000 | 1,080,000 |
+| Pipeline Rooms | 487,000 | 452,000 | 420,000 |
+
+ITEM 7. MANAGEMENT'S DISCUSSION AND ANALYSIS
+
+RevPAR Performance:
+System-wide RevPAR increased 6.7% year-over-year to $108.40, driven by rate increases (ADR +4.2%) and occupancy improvements (+1.8 percentage points). Luxury and lifestyle segments outperformed with RevPAR growth of 9.3%.
+
+Hilton Honors Loyalty Program:
+Hilton Honors membership reached 190 million members in FY2024, growing 15% year-over-year. Members accounted for approximately 62% of occupancy. The program's point breakage rate provides significant economic benefit.
+
+Technology Investments:
+We invested $350 million in technology initiatives in FY2024, including:
+- Digital Key: Available at 85% of properties, enabling contactless check-in
+- Connected Room: IoT-enabled rooms deployed across 2,000 properties
+- AI Concierge: Piloted at 500 properties with 78% guest satisfaction
+- Revenue Management: Machine learning-based pricing optimization across all brands
+
+Net Unit Growth:
+Net unit growth of 7.3% in FY2024, adding approximately 82,000 rooms. Our pipeline of 487,000 rooms represents the largest in company history. Conversion properties (existing hotels changing to Hilton brands) accounted for 28% of new rooms.

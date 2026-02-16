@@ -1,0 +1,81 @@
+HOTEL GUEST REVIEWS — CURATED DATASET
+
+=== REVIEW 1 ===
+Hotel: Grand Horizon Hotel & Resort
+Rating: 5/5
+Guest Type: Business Traveler
+Date: November 2024
+Title: "Exceptional Business Stay — Perfect for Corporate Events"
+Review: Stayed for a 3-day corporate conference. The meeting facilities were top-notch — the Grand Ballroom accommodated our 400 attendees perfectly with excellent AV equipment. The Executive Boardroom was ideal for our private strategy sessions. WiFi was fast and reliable throughout. Room was spacious and quiet, even facing the city. The concierge helped arrange dinner reservations for our executive team at Azure Restaurant, which was outstanding. Only minor issue: the fitness center was crowded during morning hours. Will definitely return for future corporate events. The event coordinator, Sarah, went above and beyond to accommodate last-minute changes.
+
+=== REVIEW 2 ===
+Hotel: Grand Horizon Hotel & Resort
+Rating: 4/5
+Guest Type: Couple (Anniversary)
+Date: October 2024
+Title: "Beautiful Property, Minor Service Inconsistencies"
+Review: Booked the Executive Suite for our 10th anniversary. The room was gorgeous with city views and the turn-down service with rose petals was a lovely touch. Azure Restaurant was phenomenal — the Mediterranean tasting menu was the highlight of our trip. The spa was relaxing, though we had to wait 20 minutes past our appointment time. The rooftop Sky Lounge had amazing cocktails and live jazz on Saturday night. Breakfast at Harvest Kitchen was excellent with fresh local ingredients. Only negatives: housekeeping missed our room one afternoon, and the valet parking took 15 minutes during peak times. Overall a wonderful anniversary celebration.
+
+=== REVIEW 3 ===
+Hotel: Grand Horizon Hotel & Resort
+Rating: 3/5
+Guest Type: Family with Children
+Date: December 2024
+Title: "Great Hotel but Not Very Family-Friendly"
+Review: Beautiful property but clearly designed more for adults. There's no kids' club or dedicated children's activities. The pool area doesn't have a shallow section for young children. Restaurant menus lack real kids' options beyond chicken nuggets. On the positive side, the rooms are spacious and clean, and the staff was friendly and accommodating. They brought extra towels and a crib without issue. The location is perfect for exploring the city. For families with young children, I'd recommend looking at properties with more family-oriented amenities. For couples or business travelers, this is a 5-star experience.
+
+=== REVIEW 4 ===
+Hotel: Coastal Breeze Resort
+Rating: 5/5
+Guest Type: Family with Children
+Date: January 2025
+Title: "Perfect Family Beach Vacation — Kids Loved Everything!"
+Review: We had the most amazing family vacation! The Coral Kids Club was a lifesaver — our 6 and 9 year olds didn't want to leave. The counselors were incredible, engaging, and safety-conscious. We booked the Family Suite which had plenty of room for our family of four, and the kitchenette was perfect for snacks. The beach is pristine and the lifeguards made us feel safe. We did the glass-bottom boat tour and snorkeling — absolutely magical. The all-inclusive package was great value — we didn't have to worry about costs for meals and activities. Tides Buffet had excellent variety, including options our picky eaters actually enjoyed. The only thing I'd improve is the WiFi speed in the rooms. Can't wait to come back!
+
+=== REVIEW 5 ===
+Hotel: Coastal Breeze Resort
+Rating: 4/5
+Guest Type: Couple (Honeymoon)
+Date: February 2025
+Title: "Romantic Getaway with Stunning Views"
+Review: Chose Coastal Breeze for our honeymoon and it mostly delivered. The Beachfront Room was breathtaking — falling asleep to the sound of waves was magical. The sunset sailing cruise was the romantic highlight of our trip. The Reef Restaurant was excellent for fine dining, and we appreciated the locally-sourced seafood. The spa couples massage was divine. We explored the beach activities and loved the paddleboarding. A few downsides: the resort was quite busy during school holiday season, and the beach bar service was slow at peak times. Also, the premium WiFi charge felt unnecessary at a 4-star resort. The wedding we witnessed on the beach was beautiful — considered renewing our vows here someday!
+
+=== REVIEW 6 ===
+Hotel: Coastal Breeze Resort
+Rating: 2/5
+Guest Type: Solo Business Traveler
+Date: March 2025
+Title: "Not Suited for Business Travelers"
+Review: Booked this for a working retreat thinking the beachside setting would be inspiring. While the property is beautiful, it's clearly a leisure resort and not set up for business needs. WiFi was painfully slow (had to pay $15/day for "premium" that was still unreliable), there's no proper business center, no meeting rooms suitable for video calls, and the rooms don't have proper desks — just a small vanity table. The noise from families and activities during the day made it impossible to concentrate. On the plus side, the food was good and the evening atmosphere was pleasant. If you're coming for vacation, it's great. If you need to work, look elsewhere.
+
+=== REVIEW 7 ===
+Hotel: Grand Horizon Hotel & Resort
+Rating: 5/5
+Guest Type: Solo Business Traveler
+Date: September 2024
+Title: "My Go-To Business Hotel — Consistently Excellent"
+Review: This is my 8th stay and Grand Horizon never disappoints. The Diamond loyalty tier benefits are outstanding — automatic suite upgrade, executive lounge access, and the personal concierge service is unmatched. The high-speed WiFi handles video conferencing without any issues. The 24-hour fitness center means I can work out at 5 AM before meetings. Harvest Kitchen breakfast is always fresh and the coffee is excellent. The business center saved me when I needed emergency printing at 11 PM. Location is perfect for downtown meetings. Staff remembers my preferences — that's the mark of true hospitality. Already booked my next three stays.
+
+=== REVIEW 8 ===
+Hotel: Coastal Breeze Resort
+Rating: 5/5
+Guest Type: Extended Family (Multi-generational)
+Date: July 2024
+Title: "Three Generations, One Unforgettable Vacation"
+Review: Organized a family reunion for 22 people across three generations (grandparents aged 75, parents, and kids ages 4-16). Coastal Breeze handled everything beautifully. The group discount on room blocks was generous. We booked two villas and several suites. The kids absolutely loved the Coral Kids Club and Teen Zone, while grandparents enjoyed the spa and quieter pool area. The all-inclusive package made budgeting easy. The beach barbecue dinner we arranged was spectacular — the events team customized the menu for dietary restrictions including my mother-in-law's gluten-free needs. The accessible rooms for our grandfather (wheelchair user) were well-designed. Best family vacation we've ever had!
+
+=== REVIEW 9 ===
+Hotel: Grand Horizon Hotel & Resort
+Rating: 4/5
+Guest Type: International Tourist
+Date: August 2024
+Title: "Luxury Stay with Excellent Location"
+Review: Visited from Tokyo for a week's holiday. The hotel's multilingual staff made check-in smooth — front desk agent spoke excellent Japanese. Room was immaculately clean and well-appointed. The Sakura Japanese Restaurant was surprisingly authentic — reminded me of restaurants in Ginza. Great sushi selection. Concierge arranged excellent city tours and helped with theatre tickets on short notice. The only areas for improvement: the gym equipment needs updating (some treadmills were out of service), and I wish there was a Japanese-style bath or onsen. The sustainability initiatives impressed me — renewable energy and no single-use plastics show environmental commitment. Would recommend to friends visiting from Japan.
+
+=== REVIEW 10 ===
+Hotel: Coastal Breeze Resort
+Rating: 3/5
+Guest Type: Budget-Conscious Traveler
+Date: November 2024
+Title: "Beautiful but Expensive — Hidden Costs Add Up"
+Review: The resort itself is beautiful and well-maintained. However, the pricing felt deceptive. The room rate looked reasonable, but then you add the $35/night resort fee, 12% resort tax, $15/day for decent WiFi, and $25/day for a good beach spot. A $249/night room ended up costing over $350/night with extras. Food prices at the restaurants are steep — a simple burger at the beach bar was $24. The all-inclusive package might be worth it if you plan to eat and drink a lot, but at $180/person/day, it's a significant add-on. That said, the beach is gorgeous, the staff is friendly, and the free activities (kayaking, paddleboarding) are genuinely fun. Just budget more than the advertised rate.

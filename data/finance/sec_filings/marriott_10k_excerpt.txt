@@ -1,0 +1,59 @@
+MARRIOTT INTERNATIONAL INC — FORM 10-K ANNUAL REPORT (Fiscal Year 2024)
+
+ITEM 1. BUSINESS
+
+Marriott International, Inc. ("Marriott" or the "Company") is a worldwide operator, franchisor, and licensor of hotel, residential, timeshare, and other lodging properties under numerous brand names at different price and service points. Our portfolio includes approximately 9,000 properties across 139 countries and territories, encompassing over 1.6 million rooms.
+
+Revenue Segments:
+- Management and Franchise Fees: $4.2 billion (FY2024), representing 62% of total revenue
+- Owned, Leased, and Other: $1.1 billion (16%)
+- Cost Reimbursements: $1.5 billion (22%)
+
+ITEM 1A. RISK FACTORS
+
+Macroeconomic Risks:
+The lodging industry is cyclical and highly sensitive to economic conditions. Factors including inflation, changes in interest rates, labor shortages, and geopolitical instability can adversely impact demand for lodging. A significant economic downturn could reduce both business and leisure travel, adversely affecting our revenues and profitability.
+
+Cybersecurity Risk:
+We face cybersecurity risks including unauthorized access to guest data. In FY2024, we invested approximately $180 million in cybersecurity infrastructure. Data breaches could result in significant financial penalties under GDPR, CCPA, and other data protection regulations.
+
+Competition:
+We compete with other hotel chains including Hilton Worldwide Holdings, Hyatt Hotels Corporation, InterContinental Hotels Group (IHG), and Wyndham Hotels & Resorts. Competition is based on room rates, quality of accommodations, brand recognition, loyalty programs, and geographic coverage.
+
+ITEM 6. SELECTED FINANCIAL DATA
+
+| Metric | FY2024 | FY2023 | FY2022 |
+|--------|--------|--------|--------|
+| Total Revenue | $6.8B | $6.4B | $5.9B |
+| Net Income | $3.1B | $2.8B | $2.4B |
+| EPS (Diluted) | $10.18 | $9.43 | $7.98 |
+| Total Debt | $11.5B | $11.2B | $10.8B |
+| RevPAR (Worldwide) | $112.50 | $105.30 | $97.60 |
+| Rooms (Total) | 1,640,000 | 1,580,000 | 1,520,000 |
+| Properties | 9,000 | 8,600 | 8,200 |
+
+ITEM 7. MANAGEMENT'S DISCUSSION AND ANALYSIS
+
+Revenue per Available Room (RevPAR):
+Global RevPAR increased 6.8% year-over-year, driven by strong leisure demand and gradual recovery in business travel. North America RevPAR reached $131.20 (+5.2%), while Asia-Pacific showed the strongest growth at $89.40 (+12.1%).
+
+Loyalty Program — Marriott Bonvoy:
+Our loyalty program has grown to 210 million members, representing a significant competitive advantage. Bonvoy members accounted for approximately 58% of room nights in FY2024. The program generates substantial fee revenue through co-branded credit card partnerships.
+
+Capital Allocation:
+In FY2024, we returned $4.5 billion to shareholders through share repurchases ($3.8B) and dividends ($0.7B). Our asset-light strategy continues to drive high returns on invested capital (ROIC of 38%).
+
+Development Pipeline:
+Our development pipeline includes approximately 573,000 rooms (3,400 properties), representing potential growth of 35% from our current portfolio. Approximately 56% of pipeline rooms are located outside the United States.
+
+ITEM 8. FINANCIAL STATEMENTS (Condensed)
+
+Consolidated Balance Sheet (as of December 31, 2024):
+Total Assets: $25.1 billion
+Total Liabilities: $24.8 billion (includes $11.5B long-term debt)
+Stockholders' Equity: $0.3 billion (negative equity due to share buybacks)
+
+Cash Flow Statement:
+Operating Cash Flow: $4.1 billion
+Capital Expenditures: $0.6 billion
+Free Cash Flow: $3.5 billion

@@ -1,0 +1,51 @@
+FINANCIAL TERMS AND CONCEPTS — FREQUENTLY ASKED QUESTIONS
+
+Q: What is Revenue Per Available Room (RevPAR)?
+A: RevPAR is the most important performance metric in the hotel industry. It is calculated by multiplying a hotel's average daily room rate (ADR) by its occupancy rate. Alternatively, RevPAR can be calculated by dividing total room revenue by the total number of available rooms. For example, if a hotel has an ADR of $150 and 70% occupancy, RevPAR = $150 x 0.70 = $105. RevPAR allows comparison across hotels of different sizes and is the primary metric investors and analysts use to evaluate hotel performance.
+
+Q: What is EBITDA and why is it important for hotel companies?
+A: EBITDA stands for Earnings Before Interest, Taxes, Depreciation, and Amortization. It measures a company's operating profitability before non-cash charges and financing decisions. For hotel companies, EBITDA is particularly important because hotels have large depreciation expenses due to their physical assets. EBITDA provides a cleaner view of operational cash generation. Hotel industry EBITDA margins typically range from 25-40%, with asset-light companies (like Marriott and Hilton) achieving higher margins than asset-heavy operators.
+
+Q: What is Funds From Operations (FFO) in hotel REITs?
+A: FFO is the key earnings metric for REITs. It equals net income plus depreciation and amortization, minus gains on property sales. Since REITs own physical real estate that depreciates for accounting purposes but may actually appreciate in value, FFO provides a more accurate picture of ongoing operating performance than net income. Adjusted FFO (AFFO) further subtracts routine capital expenditures to show true distributable cash flow.
+
+Q: What is a hotel management agreement?
+A: A hotel management agreement is a contract where a hotel brand (like Marriott or Hilton) operates a hotel on behalf of the property owner. The management company receives base management fees (typically 2-3% of revenue) and incentive management fees (typically 8-10% of operating profit above a threshold). The property owner bears the economic risk and reward of ownership while benefiting from the brand's marketing, reservation system, and operational expertise.
+
+Q: What is the difference between managed and franchised hotels?
+A: In a managed hotel, the brand company provides day-to-day management, including hiring staff, setting rates, and managing operations. The brand earns management fees. In a franchised hotel, an independent owner operates the hotel under the brand's name, following brand standards. The owner pays franchise fees (typically 4-6% of room revenue) for use of the brand name, reservation system, and loyalty program. Franchised models are more asset-light for the brand company.
+
+Q: What is Average Daily Rate (ADR)?
+A: ADR is calculated by dividing total room revenue by the number of rooms sold. It measures the average price a guest pays per room per night. ADR is a key pricing metric that reflects a hotel's rate strategy and market positioning. Luxury hotels might have ADRs of $300-$1,000+, while economy hotels might have ADRs of $60-$100.
+
+Q: What are the key financial ratios for evaluating hotel investments?
+A: Key ratios include:
+- Debt-to-EBITDA: Measures leverage (healthy: below 4x for hotel companies)
+- Interest Coverage Ratio: EBITDA/Interest Expense (healthy: above 3x)
+- Return on Invested Capital (ROIC): Measures efficiency of capital deployment
+- Gross Operating Profit per Available Room (GOPPAR): Total gross operating profit divided by available rooms
+- Total Revenue per Available Room (TRevPAR): Total revenue (including F&B, spa, etc.) divided by available rooms
+- Capitalization Rate (Cap Rate): Net Operating Income / Property Value (typically 6-9% for hotels)
+
+Q: What is the hotel development cycle?
+A: Hotel development typically follows these stages:
+1. Site Selection & Feasibility Study (3-6 months): Market analysis, demand projections
+2. Brand Selection & Agreement (2-4 months): Negotiating management or franchise terms
+3. Design & Permitting (6-12 months): Architectural design, zoning approvals
+4. Construction (18-36 months): Building the property
+5. Pre-Opening (3-6 months): Hiring, training, marketing
+6. Stabilization (12-24 months): Reaching mature occupancy levels
+Total timeline: 4-7 years from conception to stabilized operations
+
+Q: What is the impact of inflation on hotel revenues?
+A: Hotels are considered natural inflation hedges because they can adjust room rates daily, unlike commercial real estate with long-term fixed leases. When inflation rises, hotels can increase ADRs to match or exceed inflation. However, operating costs (labor, utilities, supplies) also rise with inflation. Historically, hotel RevPAR has grown at 1-2% above inflation during economic expansions, making hotels attractive investments in inflationary environments.
+
+Q: What sustainability metrics matter for hotel investors?
+A: Key ESG metrics include:
+- Energy Use Intensity (EUI): kWh per square foot per year
+- Water Consumption: Gallons per occupied room night
+- Carbon Emissions: Scope 1, 2, and 3 greenhouse gas emissions
+- Waste Diversion Rate: Percentage of waste diverted from landfills
+- Green Certifications: LEED, Green Key, EarthCheck
+- Social Metrics: Employee turnover, diversity ratios, community impact
+Hotels with strong ESG programs command 7-12% ADR premiums and attract ESG-focused institutional investors.

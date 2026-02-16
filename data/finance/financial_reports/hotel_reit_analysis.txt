@@ -1,0 +1,94 @@
+HOTEL REAL ESTATE INVESTMENT TRUST (REIT) ANALYSIS — 2024
+
+OVERVIEW
+
+Hotel REITs are publicly traded companies that own and invest in hotel properties, offering investors exposure to the hospitality sector with the tax advantages and liquidity of REIT structures. The hotel REIT sector had a total market capitalization of approximately $55 billion as of December 2024.
+
+MAJOR HOTEL REITs COMPARISON
+
+1. Host Hotels & Resorts (HST)
+   - Market Cap: $12.8 billion
+   - Properties: 77 luxury and upper-upscale hotels
+   - Total Rooms: 42,700
+   - FFO Per Share: $1.82
+   - Dividend Yield: 4.2%
+   - RevPAR: $198.60
+   - EBITDA Margin: 28.5%
+   - Debt/EBITDA: 2.1x
+   - Key Markets: New York, San Francisco, Miami, Hawaii
+
+2. Park Hotels & Resorts (PK)
+   - Market Cap: $3.2 billion
+   - Properties: 42 premium hotels
+   - Total Rooms: 26,800
+   - FFO Per Share: $2.15
+   - Dividend Yield: 5.8%
+   - RevPAR: $172.40
+   - EBITDA Margin: 25.2%
+   - Debt/EBITDA: 4.8x
+
+3. Pebblebrook Hotel Trust (PEB)
+   - Market Cap: $2.8 billion
+   - Properties: 46 upper-upscale hotels
+   - Total Rooms: 11,900
+   - FFO Per Share: $1.42
+   - Dividend Yield: 0.4%
+   - RevPAR: $185.30
+   - EBITDA Margin: 26.8%
+   - Debt/EBITDA: 5.2x
+
+4. RLJ Lodging Trust (RLJ)
+   - Market Cap: $1.5 billion
+   - Properties: 96 focused-service hotels
+   - Total Rooms: 21,400
+   - FFO Per Share: $1.68
+   - Dividend Yield: 6.2%
+   - RevPAR: $112.80
+   - EBITDA Margin: 32.1%
+   - Debt/EBITDA: 3.5x
+
+VALUATION METRICS
+
+Hotel REIT Valuation Multiples (Industry Average):
+- Price/FFO: 12.5x
+- EV/EBITDA: 14.2x
+- Price/Book: 1.3x
+- Cap Rate: 7.2%
+
+Compared to Other REIT Sectors:
+- Industrial REITs: P/FFO 22.8x (premium due to e-commerce tailwinds)
+- Residential REITs: P/FFO 18.4x
+- Office REITs: P/FFO 9.6x (discount due to remote work)
+- Hotel REITs: P/FFO 12.5x (cyclical discount)
+
+INVESTMENT CONSIDERATIONS
+
+Advantages of Hotel REITs:
+1. Daily Rate Adjustments: Unlike other CRE sectors with long-term leases, hotels reprice rooms daily, providing natural inflation protection
+2. Recovery Upside: Hotel REITs have significant operating leverage, with earnings improving rapidly as occupancy increases
+3. Dividend Income: Average dividend yield of 3-6%, supported by REIT distribution requirements
+4. Portfolio Diversification: Low correlation to other equity sectors
+
+Risks:
+1. High Cyclicality: Hotel revenues decline 20-40% in recessions
+2. Capital Intensive: Hotels require regular renovation (typically every 7-10 years, costing $20,000-$50,000 per room)
+3. Operating Leverage: High fixed costs amplify revenue declines
+4. Interest Rate Sensitivity: Higher rates increase financing costs and reduce property valuations
+
+CAPITAL EXPENDITURE ANALYSIS
+
+Typical Hotel CapEx Requirements:
+- Routine FF&E (Furniture, Fixtures & Equipment): 4-5% of revenue annually
+- Major Renovation: $25,000-$50,000 per room every 7-10 years
+- Technology Upgrades: $2,000-$5,000 per room
+- Sustainability Retrofits: $3,000-$8,000 per room (with 3-5 year payback)
+
+ROI on Renovations:
+- Room renovation: 15-25% RevPAR uplift within 2 years
+- Lobby/common area renovation: 8-12% guest satisfaction improvement
+- F&B outlet upgrades: 20-30% food & beverage revenue increase
+- Spa/wellness additions: 10-15% ADR premium
+
+OUTLOOK
+
+Hotel REITs are positioned for moderate growth in 2025, supported by continued travel demand normalization and limited new supply (construction pipeline at historic lows). We recommend overweight positions in luxury-focused REITs with strong balance sheets and urban market exposure.

@@ -1,0 +1,3027 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "METRIC",
+      "domain": "finance",
+      "domains": "finance,cross_domain,hotel",
+      "sources": "hotel_operations_guide.txt,financial_terms_faq.txt,marriott_10k_excerpt.txt,hospitality_sector_analysis.txt,hotel_investment_analysis.txt,hotel_reit_analysis.txt,hilton_10k_excerpt.txt",
+      "id": "REVPAR"
+    },
+    {
+      "type": "METRIC",
+      "domain": "finance",
+      "domains": "finance,cross_domain",
+      "sources": "financial_terms_faq.txt,hospitality_sector_analysis.txt,hotel_investment_analysis.txt,hotel_reit_analysis.txt,hilton_10k_excerpt.txt",
+      "id": "ADR"
+    },
+    {
+      "type": "SEGMENT",
+      "domain": "finance",
+      "domains": "finance,cross_domain,hotel",
+      "sources": "hotel_operations_guide.txt,hotel_investment_analysis.txt,financial_terms_faq.txt,hospitality_sector_analysis.txt,hotel_reit_analysis.txt,grand_horizon_hotel_policies.txt,hilton_10k_excerpt.txt,hotel_reviews_dataset.txt",
+      "id": "Luxury"
+    },
+    {
+      "type": "SEGMENT",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hospitality_sector_analysis.txt",
+      "id": "Upper Upscale"
+    },
+    {
+      "type": "SEGMENT",
+      "domain": "finance",
+      "domains": "finance,cross_domain",
+      "sources": "hotel_reit_analysis.txt,hotel_investment_analysis.txt,hospitality_sector_analysis.txt",
+      "id": "Upscale"
+    },
+    {
+      "type": "SEGMENT",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hospitality_sector_analysis.txt",
+      "id": "Upper Midscale"
+    },
+    {
+      "type": "SEGMENT",
+      "domain": "finance",
+      "domains": "finance,cross_domain",
+      "sources": "hotel_investment_analysis.txt,hospitality_sector_analysis.txt",
+      "id": "Midscale"
+    },
+    {
+      "type": "SEGMENT",
+      "domain": "finance",
+      "domains": "finance,cross_domain",
+      "sources": "hotel_investment_analysis.txt,financial_terms_faq.txt,hospitality_sector_analysis.txt",
+      "id": "Economy"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "marriott_10k_excerpt.txt,hospitality_sector_analysis.txt",
+      "id": "Marriott International"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "marriott_10k_excerpt.txt,hilton_10k_excerpt.txt,hospitality_sector_analysis.txt",
+      "id": "Hilton Worldwide"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "finance",
+      "domains": "finance,cross_domain",
+      "sources": "hotel_investment_analysis.txt,marriott_10k_excerpt.txt,hospitality_sector_analysis.txt",
+      "id": "Ihg"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "marriott_10k_excerpt.txt,hospitality_sector_analysis.txt",
+      "id": "Wyndham"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hospitality_sector_analysis.txt",
+      "id": "Accor"
+    },
+    {
+      "type": "SEGMENT",
+      "domain": "finance",
+      "domains": "finance,cross_domain,hotel",
+      "sources": "hospitality_sector_analysis.txt,coastal_breeze_resort_policies.txt,hotel_investment_analysis.txt,grand_horizon_hotel_policies.txt,hotel_reviews_dataset.txt",
+      "id": "Resort"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "finance",
+      "domains": "finance,cross_domain",
+      "sources": "hotel_investment_analysis.txt,marriott_10k_excerpt.txt,financial_terms_faq.txt,hospitality_sector_analysis.txt",
+      "id": "Marriott"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "finance",
+      "domains": "finance,cross_domain",
+      "sources": "hilton_10k_excerpt.txt,hotel_investment_analysis.txt,financial_terms_faq.txt,hospitality_sector_analysis.txt",
+      "id": "Hilton"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hospitality_sector_analysis.txt",
+      "id": "Hyatt"
+    },
+    {
+      "type": "METRIC",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "financial_terms_faq.txt,hospitality_sector_analysis.txt",
+      "id": "DEBT-TO-EBITDA"
+    },
+    {
+      "type": "CONCEPT",
+      "domain": "finance",
+      "domains": "finance,cross_domain",
+      "sources": "hotel_investment_analysis.txt,hospitality_sector_analysis.txt",
+      "id": "Asset-Light Model"
+    },
+    {
+      "type": "CONCEPT",
+      "domain": "finance",
+      "domains": "finance,cross_domain,hotel",
+      "sources": "hotel_investment_analysis.txt,hotel_operations_guide.txt,hospitality_sector_analysis.txt",
+      "id": "Dynamic Pricing"
+    },
+    {
+      "type": "CONCEPT",
+      "domain": "finance",
+      "domains": "finance,hotel",
+      "sources": "hospitality_sector_analysis.txt,hotel_operations_guide.txt,hilton_10k_excerpt.txt",
+      "id": "Iot"
+    },
+    {
+      "type": "CONCEPT",
+      "domain": "finance",
+      "domains": "finance,cross_domain",
+      "sources": "hotel_investment_analysis.txt,hospitality_sector_analysis.txt,financial_terms_faq.txt,hilton_10k_excerpt.txt",
+      "id": "Esg"
+    },
+    {
+      "type": "SEGMENT",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hospitality_sector_analysis.txt",
+      "id": "Extended-Stay"
+    },
+    {
+      "type": "METRIC",
+      "domain": "finance",
+      "domains": "finance,cross_domain",
+      "sources": "hotel_investment_analysis.txt,financial_terms_faq.txt,hospitality_sector_analysis.txt,hotel_reit_analysis.txt,hilton_10k_excerpt.txt",
+      "id": "EBITDA"
+    },
+    {
+      "type": "SEGMENT",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hilton_10k_excerpt.txt,hospitality_sector_analysis.txt",
+      "id": "Lifestyle"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hotel_reit_analysis.txt",
+      "id": "Host Hotels"
+    },
+    {
+      "type": "METRIC",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hotel_reit_analysis.txt,financial_terms_faq.txt",
+      "id": "FFO"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hotel_reit_analysis.txt",
+      "id": "Park Hotels"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hotel_reit_analysis.txt",
+      "id": "Pebblebrook"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hotel_reit_analysis.txt",
+      "id": "Rlj Lodging"
+    },
+    {
+      "type": "METRIC",
+      "domain": "finance",
+      "domains": "finance,cross_domain",
+      "sources": "hotel_reit_analysis.txt,hotel_investment_analysis.txt,financial_terms_faq.txt",
+      "id": "CAP RATE"
+    },
+    {
+      "type": "METRIC",
+      "domain": "finance",
+      "domains": "finance,cross_domain",
+      "sources": "hotel_reit_analysis.txt,hotel_investment_analysis.txt",
+      "id": "ROI"
+    },
+    {
+      "type": "METRIC",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "financial_terms_faq.txt",
+      "id": "AFFO"
+    },
+    {
+      "type": "CONCEPT",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "financial_terms_faq.txt",
+      "id": "Management Agreement"
+    },
+    {
+      "type": "CONCEPT",
+      "domain": "finance",
+      "domains": "finance,cross_domain,hotel",
+      "sources": "hotel_operations_guide.txt,financial_terms_faq.txt,marriott_10k_excerpt.txt,hotel_investment_analysis.txt,grand_horizon_hotel_policies.txt,hilton_10k_excerpt.txt",
+      "id": "Loyalty Program"
+    },
+    {
+      "type": "METRIC",
+      "domain": "finance",
+      "domains": "finance,cross_domain",
+      "sources": "hotel_investment_analysis.txt,marriott_10k_excerpt.txt,financial_terms_faq.txt",
+      "id": "ROIC"
+    },
+    {
+      "type": "METRIC",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "financial_terms_faq.txt",
+      "id": "GOPPAR"
+    },
+    {
+      "type": "METRIC",
+      "domain": "finance",
+      "domains": "finance,cross_domain",
+      "sources": "hotel_investment_analysis.txt,financial_terms_faq.txt",
+      "id": "TREVPAR"
+    },
+    {
+      "type": "CONCEPT",
+      "domain": "finance",
+      "domains": "finance,hotel",
+      "sources": "financial_terms_faq.txt,grand_horizon_hotel_policies.txt",
+      "id": "Leed"
+    },
+    {
+      "type": "BRAND",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hilton_10k_excerpt.txt",
+      "id": "Waldorf Astoria"
+    },
+    {
+      "type": "BRAND",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hilton_10k_excerpt.txt",
+      "id": "Conrad"
+    },
+    {
+      "type": "BRAND",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hilton_10k_excerpt.txt",
+      "id": "Doubletree"
+    },
+    {
+      "type": "BRAND",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hilton_10k_excerpt.txt",
+      "id": "Embassy Suites"
+    },
+    {
+      "type": "BRAND",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hilton_10k_excerpt.txt",
+      "id": "Hampton"
+    },
+    {
+      "type": "BRAND",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hilton_10k_excerpt.txt",
+      "id": "Hilton Garden Inn"
+    },
+    {
+      "type": "METRIC",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "marriott_10k_excerpt.txt,hilton_10k_excerpt.txt",
+      "id": "EPS"
+    },
+    {
+      "type": "BRAND",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hilton_10k_excerpt.txt",
+      "id": "Hilton Honors"
+    },
+    {
+      "type": "CONCEPT",
+      "domain": "finance",
+      "domains": "finance,cross_domain,hotel",
+      "sources": "hotel_investment_analysis.txt,hotel_operations_guide.txt,hilton_10k_excerpt.txt",
+      "id": "Digital Key"
+    },
+    {
+      "type": "CONCEPT",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "hilton_10k_excerpt.txt",
+      "id": "Ai Concierge"
+    },
+    {
+      "type": "CONCEPT",
+      "domain": "finance",
+      "domains": "finance,cross_domain,hotel",
+      "sources": "hotel_investment_analysis.txt,hotel_operations_guide.txt,hilton_10k_excerpt.txt",
+      "id": "Revenue Management"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "marriott_10k_excerpt.txt",
+      "id": "Hyatt Hotels"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "marriott_10k_excerpt.txt",
+      "id": "Intercontinental"
+    },
+    {
+      "type": "BRAND",
+      "domain": "finance",
+      "domains": "finance",
+      "sources": "marriott_10k_excerpt.txt",
+      "id": "Marriott Bonvoy"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "hotel",
+      "domains": "hotel",
+      "sources": "hotel_operations_guide.txt",
+      "id": "Mews"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "hotel",
+      "domains": "hotel",
+      "sources": "hotel_operations_guide.txt",
+      "id": "Cloudbeds"
+    },
+    {
+      "type": "CONCEPT",
+      "domain": "hotel",
+      "domains": "hotel",
+      "sources": "hotel_operations_guide.txt",
+      "id": "Overbooking"
+    },
+    {
+      "type": "METRIC",
+      "domain": "hotel",
+      "domains": "hotel",
+      "sources": "hotel_operations_guide.txt",
+      "id": "NPS"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "hotel",
+      "domains": "hotel",
+      "sources": "hotel_operations_guide.txt",
+      "id": "Oracle"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "hotel",
+      "domains": "hotel",
+      "sources": "hotel_operations_guide.txt",
+      "id": "Ideas"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "hotel",
+      "domains": "hotel",
+      "sources": "hotel_operations_guide.txt",
+      "id": "Duetto"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "hotel",
+      "domains": "hotel",
+      "sources": "coastal_breeze_resort_policies.txt,hotel_reviews_dataset.txt",
+      "id": "Coastal Breeze"
+    },
+    {
+      "type": "COMPANY",
+      "domain": "hotel",
+      "domains": "cross_domain,hotel",
+      "sources": "hotel_investment_analysis.txt,grand_horizon_hotel_policies.txt,hotel_reviews_dataset.txt",
+      "id": "Grand Horizon"
+    },
+    {
+      "type": "BRAND",
+      "domain": "hotel",
+      "domains": "hotel",
+      "sources": "grand_horizon_hotel_policies.txt",
+      "id": "Grand Rewards"
+    },
+    {
+      "type": "CONCEPT",
+      "domain": "cross_domain",
+      "domains": "cross_domain",
+      "sources": "hotel_investment_analysis.txt",
+      "id": "Smart Room"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "related_metric",
+      "weight": 6,
+      "source": "REVPAR",
+      "target": "ADR"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 5,
+      "source": "REVPAR",
+      "target": "Luxury"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 2,
+      "source": "REVPAR",
+      "target": "Lifestyle"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 5,
+      "source": "REVPAR",
+      "target": "EBITDA"
+    },
+    {
+      "relation": "measured_by",
+      "weight": 1,
+      "source": "REVPAR",
+      "target": "Host Hotels"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 2,
+      "source": "REVPAR",
+      "target": "Upscale"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 3,
+      "source": "REVPAR",
+      "target": "FFO"
+    },
+    {
+      "relation": "measured_by",
+      "weight": 1,
+      "source": "REVPAR",
+      "target": "Park Hotels"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "REVPAR",
+      "target": "Pebblebrook"
+    },
+    {
+      "relation": "measured_by",
+      "weight": 1,
+      "source": "REVPAR",
+      "target": "Rlj Lodging"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "REVPAR",
+      "target": "CAP RATE"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 2,
+      "source": "REVPAR",
+      "target": "ROI"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 2,
+      "source": "REVPAR",
+      "target": "EPS"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "REVPAR",
+      "target": "Hilton"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "REVPAR",
+      "target": "Hilton Honors"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "REVPAR",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "impacts",
+      "weight": 3,
+      "source": "REVPAR",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "impacts",
+      "weight": 1,
+      "source": "REVPAR",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "REVPAR",
+      "target": "Resort"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Resort",
+      "weight": 1,
+      "source": "REVPAR",
+      "target": "Marriott International"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Hilton,Marriott International,Resort",
+      "weight": 3,
+      "source": "REVPAR",
+      "target": "Hilton Worldwide"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,Resort,Hilton,EBITDA,Hilton Worldwide",
+      "weight": 5,
+      "source": "REVPAR",
+      "target": "Ihg"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,Resort,Hilton,Ihg,Hilton Worldwide",
+      "weight": 5,
+      "source": "REVPAR",
+      "target": "Wyndham"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott International,Resort,Ihg,Hilton Worldwide",
+      "weight": 5,
+      "source": "REVPAR",
+      "target": "Accor"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Loyalty Program,Marriott International,Hilton,Ihg",
+      "weight": 6,
+      "source": "REVPAR",
+      "target": "Marriott"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott,Ihg,Hilton,Wyndham",
+      "weight": 4,
+      "source": "REVPAR",
+      "target": "Hyatt"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Ihg,Wyndham,Hilton Worldwide",
+      "weight": 3,
+      "source": "REVPAR",
+      "target": "Hyatt Hotels"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Ihg,Wyndham,Hyatt Hotels,Hilton Worldwide",
+      "weight": 4,
+      "source": "REVPAR",
+      "target": "Intercontinental"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 4,
+      "source": "ADR",
+      "target": "Luxury"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "ADR",
+      "target": "Upper Upscale"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "ADR",
+      "target": "Upscale"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "ADR",
+      "target": "Upper Midscale"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "ADR",
+      "target": "Midscale"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 2,
+      "source": "ADR",
+      "target": "Economy"
+    },
+    {
+      "relation": "impacts",
+      "weight": 1,
+      "source": "ADR",
+      "target": "Dynamic Pricing"
+    },
+    {
+      "relation": "impacts",
+      "weight": 1,
+      "source": "ADR",
+      "target": "Iot"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 2,
+      "source": "ADR",
+      "target": "Esg"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "ADR",
+      "target": "ROI"
+    },
+    {
+      "relation": "impacts",
+      "weight": 1,
+      "source": "ADR",
+      "target": "Leed"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "ADR",
+      "target": "Lifestyle"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "ADR",
+      "target": "Hilton"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "ADR",
+      "target": "Hilton Honors"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "ADR",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "ADR",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "ADR",
+      "target": "CAP RATE"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Luxury",
+      "target": "Upper Upscale"
+    },
+    {
+      "relation": "related_to",
+      "weight": 3,
+      "source": "Luxury",
+      "target": "Upscale"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Luxury",
+      "target": "Upper Midscale"
+    },
+    {
+      "relation": "related_to",
+      "weight": 2,
+      "source": "Luxury",
+      "target": "Midscale"
+    },
+    {
+      "relation": "related_to",
+      "weight": 3,
+      "source": "Luxury",
+      "target": "Economy"
+    },
+    {
+      "relation": "related_to",
+      "weight": 2,
+      "source": "Luxury",
+      "target": "Lifestyle"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 2,
+      "source": "Luxury",
+      "target": "EBITDA"
+    },
+    {
+      "relation": "operates_in",
+      "weight": 1,
+      "source": "Luxury",
+      "target": "Host Hotels"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Luxury",
+      "target": "FFO"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Luxury",
+      "target": "Hilton"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Luxury",
+      "target": "Hilton Honors"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Luxury",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Luxury",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Luxury",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "operates_in",
+      "weight": 2,
+      "source": "Luxury",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "related_to",
+      "weight": 2,
+      "source": "Luxury",
+      "target": "Resort"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "REVPAR,Resort",
+      "weight": 2,
+      "source": "Luxury",
+      "target": "Marriott International"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Resort,Hilton,Marriott International,REVPAR",
+      "weight": 4,
+      "source": "Luxury",
+      "target": "Hilton Worldwide"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,REVPAR,Resort,Hilton,EBITDA",
+      "weight": 6,
+      "source": "Luxury",
+      "target": "Ihg"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,REVPAR,Resort,Hilton,Ihg",
+      "weight": 6,
+      "source": "Luxury",
+      "target": "Wyndham"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott International,REVPAR,Resort,Ihg",
+      "weight": 6,
+      "source": "Luxury",
+      "target": "Accor"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Loyalty Program,REVPAR,Marriott International,Hilton",
+      "weight": 7,
+      "source": "Luxury",
+      "target": "Marriott"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott,REVPAR,Hilton,Ihg",
+      "weight": 5,
+      "source": "Luxury",
+      "target": "Hyatt"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "FFO,REVPAR,EBITDA",
+      "weight": 3,
+      "source": "Luxury",
+      "target": "Park Hotels"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Upscale,REVPAR,Park Hotels,FFO,EBITDA",
+      "weight": 5,
+      "source": "Luxury",
+      "target": "Pebblebrook"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "FFO,REVPAR,EBITDA",
+      "weight": 3,
+      "source": "Luxury",
+      "target": "Rlj Lodging"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Ihg,Wyndham,REVPAR,Hilton Worldwide",
+      "weight": 4,
+      "source": "Luxury",
+      "target": "Hyatt Hotels"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,REVPAR,Ihg,Hyatt Hotels,Hilton Worldwide",
+      "weight": 5,
+      "source": "Luxury",
+      "target": "Intercontinental"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Upper Upscale",
+      "target": "Upscale"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Upper Upscale",
+      "target": "Upper Midscale"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Upper Upscale",
+      "target": "Midscale"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Upper Upscale",
+      "target": "Economy"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Upscale",
+      "target": "Upper Midscale"
+    },
+    {
+      "relation": "related_to",
+      "weight": 2,
+      "source": "Upscale",
+      "target": "Midscale"
+    },
+    {
+      "relation": "related_to",
+      "weight": 2,
+      "source": "Upscale",
+      "target": "Economy"
+    },
+    {
+      "relation": "operates_in",
+      "weight": 1,
+      "source": "Upscale",
+      "target": "Host Hotels"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 2,
+      "source": "Upscale",
+      "target": "FFO"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 2,
+      "source": "Upscale",
+      "target": "EBITDA"
+    },
+    {
+      "relation": "operates_in",
+      "weight": 1,
+      "source": "Upscale",
+      "target": "Pebblebrook"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Upper Midscale",
+      "target": "Midscale"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Upper Midscale",
+      "target": "Economy"
+    },
+    {
+      "relation": "related_to",
+      "weight": 2,
+      "source": "Midscale",
+      "target": "Economy"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Midscale",
+      "target": "Extended-Stay"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Marriott International",
+      "target": "Resort"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Marriott International",
+      "target": "Hilton Worldwide"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Marriott International",
+      "target": "Ihg"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Marriott International",
+      "target": "Wyndham"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Marriott International",
+      "target": "Accor"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Marriott International",
+      "target": "Marriott"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott,Luxury,REVPAR",
+      "weight": 3,
+      "source": "Marriott International",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,REVPAR",
+      "weight": 2,
+      "source": "Marriott International",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,REVPAR,Digital Key",
+      "weight": 3,
+      "source": "Marriott International",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management",
+      "weight": 1,
+      "source": "Marriott International",
+      "target": "Mews"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Mews",
+      "weight": 2,
+      "source": "Marriott International",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Cloudbeds,Mews",
+      "weight": 3,
+      "source": "Marriott International",
+      "target": "Oracle"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Mews",
+      "weight": 4,
+      "source": "Marriott International",
+      "target": "Ideas"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Mews,Ideas",
+      "weight": 5,
+      "source": "Marriott International",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Resort",
+      "weight": 1,
+      "source": "Marriott International",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,Resort",
+      "weight": 2,
+      "source": "Marriott International",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Loyalty Program",
+      "weight": 1,
+      "source": "Marriott International",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Hilton Worldwide",
+      "target": "Resort"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 2,
+      "source": "Hilton Worldwide",
+      "target": "Ihg"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 2,
+      "source": "Hilton Worldwide",
+      "target": "Wyndham"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Hilton Worldwide",
+      "target": "Accor"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Hilton Worldwide",
+      "target": "Hilton"
+    },
+    {
+      "relation": "owns_brand",
+      "weight": 1,
+      "source": "Hilton Worldwide",
+      "target": "Waldorf Astoria"
+    },
+    {
+      "relation": "owns_brand",
+      "weight": 1,
+      "source": "Hilton Worldwide",
+      "target": "Conrad"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Hilton Worldwide",
+      "target": "Hyatt Hotels"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Hilton Worldwide",
+      "target": "Intercontinental"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,Marriott International,Hilton,REVPAR",
+      "weight": 4,
+      "source": "Hilton Worldwide",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,Luxury,REVPAR",
+      "weight": 3,
+      "source": "Hilton Worldwide",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,Luxury,REVPAR,Digital Key",
+      "weight": 4,
+      "source": "Hilton Worldwide",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Marriott International",
+      "weight": 2,
+      "source": "Hilton Worldwide",
+      "target": "Mews"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Marriott International,Mews",
+      "weight": 3,
+      "source": "Hilton Worldwide",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Marriott International,Cloudbeds,Mews",
+      "weight": 4,
+      "source": "Hilton Worldwide",
+      "target": "Oracle"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Marriott International,Mews",
+      "weight": 5,
+      "source": "Hilton Worldwide",
+      "target": "Ideas"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Marriott International,Mews",
+      "weight": 6,
+      "source": "Hilton Worldwide",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,Resort",
+      "weight": 2,
+      "source": "Hilton Worldwide",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,Marriott International,Resort",
+      "weight": 3,
+      "source": "Hilton Worldwide",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Loyalty Program,Marriott International",
+      "weight": 2,
+      "source": "Hilton Worldwide",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Ihg",
+      "target": "Resort"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 3,
+      "source": "Ihg",
+      "target": "Wyndham"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Ihg",
+      "target": "Accor"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Ihg",
+      "target": "DEBT-TO-EBITDA"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 2,
+      "source": "Ihg",
+      "target": "Marriott"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 2,
+      "source": "Ihg",
+      "target": "Hilton"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Ihg",
+      "target": "Hyatt"
+    },
+    {
+      "relation": "associated_with,implements",
+      "weight": 2,
+      "source": "Ihg",
+      "target": "Asset-Light Model"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Ihg",
+      "target": "Hyatt Hotels"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Ihg",
+      "target": "Intercontinental"
+    },
+    {
+      "relation": "measured_by",
+      "weight": 1,
+      "source": "Ihg",
+      "target": "EBITDA"
+    },
+    {
+      "relation": "measured_by",
+      "weight": 1,
+      "source": "Ihg",
+      "target": "ROIC"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott,Marriott International,REVPAR,Hilton,Luxury",
+      "weight": 6,
+      "source": "Ihg",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,Luxury,REVPAR,Hilton Worldwide",
+      "weight": 4,
+      "source": "Ihg",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,REVPAR,Digital Key,Luxury,Hilton Worldwide",
+      "weight": 5,
+      "source": "Ihg",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Marriott International,Hilton Worldwide",
+      "weight": 3,
+      "source": "Ihg",
+      "target": "Mews"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Hilton Worldwide,Revenue Management,Marriott International,Mews",
+      "weight": 4,
+      "source": "Ihg",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Cloudbeds,Marriott International,Mews,Hilton Worldwide",
+      "weight": 5,
+      "source": "Ihg",
+      "target": "Oracle"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Marriott International,Mews",
+      "weight": 6,
+      "source": "Ihg",
+      "target": "Ideas"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Marriott International,Mews",
+      "weight": 7,
+      "source": "Ihg",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,Resort,Hilton Worldwide",
+      "weight": 3,
+      "source": "Ihg",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,Marriott International,Resort,Hilton Worldwide",
+      "weight": 4,
+      "source": "Ihg",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Loyalty Program,Marriott International,Hilton Worldwide",
+      "weight": 3,
+      "source": "Ihg",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Wyndham",
+      "target": "Resort"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Wyndham",
+      "target": "Accor"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Wyndham",
+      "target": "DEBT-TO-EBITDA"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Wyndham",
+      "target": "Marriott"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Wyndham",
+      "target": "Hilton"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Wyndham",
+      "target": "Hyatt"
+    },
+    {
+      "relation": "implements",
+      "weight": 1,
+      "source": "Wyndham",
+      "target": "Asset-Light Model"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Wyndham",
+      "target": "Hyatt Hotels"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Wyndham",
+      "target": "Intercontinental"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott,Marriott International,REVPAR,Hilton,Ihg",
+      "weight": 7,
+      "source": "Wyndham",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,REVPAR,Ihg,Luxury,Hilton Worldwide",
+      "weight": 5,
+      "source": "Wyndham",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,REVPAR,Digital Key,Ihg,Luxury",
+      "weight": 6,
+      "source": "Wyndham",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Ihg,Revenue Management,Marriott International,Hilton Worldwide",
+      "weight": 4,
+      "source": "Wyndham",
+      "target": "Mews"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Marriott International,Mews,Ihg,Hilton Worldwide",
+      "weight": 5,
+      "source": "Wyndham",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Cloudbeds,Marriott International,Mews,Ihg",
+      "weight": 6,
+      "source": "Wyndham",
+      "target": "Oracle"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Marriott International,Mews",
+      "weight": 7,
+      "source": "Wyndham",
+      "target": "Ideas"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Marriott International,Mews",
+      "weight": 8,
+      "source": "Wyndham",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Ihg,Marriott International,Resort,Hilton Worldwide",
+      "weight": 4,
+      "source": "Wyndham",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,Resort,Ihg,Luxury,Hilton Worldwide",
+      "weight": 5,
+      "source": "Wyndham",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Loyalty Program,Marriott International,Ihg,Hilton Worldwide",
+      "weight": 4,
+      "source": "Wyndham",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Accor",
+      "target": "Resort"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott International,REVPAR,Ihg,Luxury",
+      "weight": 6,
+      "source": "Accor",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott International,REVPAR,Ihg,Luxury",
+      "weight": 6,
+      "source": "Accor",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott International,REVPAR,Digital Key,Ihg",
+      "weight": 7,
+      "source": "Accor",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Marriott International,Ihg,Hilton Worldwide",
+      "weight": 5,
+      "source": "Accor",
+      "target": "Mews"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Marriott International,Mews,Ihg",
+      "weight": 6,
+      "source": "Accor",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Cloudbeds,Marriott International,Mews",
+      "weight": 7,
+      "source": "Accor",
+      "target": "Oracle"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Oracle,Cloudbeds,Marriott International",
+      "weight": 8,
+      "source": "Accor",
+      "target": "Ideas"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Oracle,Cloudbeds,Marriott International",
+      "weight": 9,
+      "source": "Accor",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott International,Resort,Ihg,Hilton Worldwide",
+      "weight": 5,
+      "source": "Accor",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott International,Resort,Ihg,Luxury",
+      "weight": 6,
+      "source": "Accor",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Loyalty Program,Marriott International,Ihg,Hilton Worldwide",
+      "weight": 5,
+      "source": "Accor",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "operates_in",
+      "weight": 6,
+      "source": "Resort",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "operates_in",
+      "weight": 6,
+      "source": "Resort",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott International,REVPAR,Ihg,Luxury",
+      "weight": 5,
+      "source": "Resort",
+      "target": "Marriott"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott,REVPAR,Ihg,Luxury",
+      "weight": 6,
+      "source": "Resort",
+      "target": "Hilton"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott,REVPAR,Hilton,Ihg",
+      "weight": 6,
+      "source": "Resort",
+      "target": "Hyatt"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,REVPAR",
+      "weight": 2,
+      "source": "Resort",
+      "target": "Host Hotels"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,REVPAR",
+      "weight": 2,
+      "source": "Resort",
+      "target": "Park Hotels"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Park Hotels,Luxury,REVPAR",
+      "weight": 3,
+      "source": "Resort",
+      "target": "Pebblebrook"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,REVPAR",
+      "weight": 2,
+      "source": "Resort",
+      "target": "Rlj Lodging"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,REVPAR,Ihg,Luxury,Hilton Worldwide",
+      "weight": 5,
+      "source": "Resort",
+      "target": "Hyatt Hotels"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,REVPAR,Ihg,Luxury,Hyatt Hotels",
+      "weight": 6,
+      "source": "Resort",
+      "target": "Intercontinental"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Marriott",
+      "target": "DEBT-TO-EBITDA"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 4,
+      "source": "Marriott",
+      "target": "Hilton"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Marriott",
+      "target": "Hyatt"
+    },
+    {
+      "relation": "associated_with,implements",
+      "weight": 2,
+      "source": "Marriott",
+      "target": "Asset-Light Model"
+    },
+    {
+      "relation": "measured_by,associated_with",
+      "weight": 2,
+      "source": "Marriott",
+      "target": "EBITDA"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Marriott",
+      "target": "Management Agreement"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Marriott",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "owns_brand",
+      "weight": 1,
+      "source": "Marriott",
+      "target": "Marriott Bonvoy"
+    },
+    {
+      "relation": "measured_by",
+      "weight": 1,
+      "source": "Marriott",
+      "target": "ROIC"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott International,REVPAR,Ihg,Luxury",
+      "weight": 5,
+      "source": "Marriott",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott International,REVPAR,Digital Key,Ihg",
+      "weight": 6,
+      "source": "Marriott",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,Revenue Management,Wyndham,Ihg",
+      "weight": 4,
+      "source": "Marriott",
+      "target": "Mews"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Marriott International,Mews,Ihg",
+      "weight": 5,
+      "source": "Marriott",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Cloudbeds,Marriott International,Mews",
+      "weight": 6,
+      "source": "Marriott",
+      "target": "Oracle"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Oracle,Cloudbeds,Marriott International",
+      "weight": 7,
+      "source": "Marriott",
+      "target": "Ideas"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Oracle,Cloudbeds,Marriott International",
+      "weight": 8,
+      "source": "Marriott",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Marriott International,Wyndham,Resort,Ihg",
+      "weight": 4,
+      "source": "Marriott",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott International,Resort,Ihg,Luxury",
+      "weight": 5,
+      "source": "Marriott",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Loyalty Program,Wyndham,Ihg,Marriott International",
+      "weight": 4,
+      "source": "Marriott",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Hilton",
+      "target": "DEBT-TO-EBITDA"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Hilton",
+      "target": "Hyatt"
+    },
+    {
+      "relation": "associated_with,implements",
+      "weight": 2,
+      "source": "Hilton",
+      "target": "Asset-Light Model"
+    },
+    {
+      "relation": "measured_by,associated_with",
+      "weight": 2,
+      "source": "Hilton",
+      "target": "EBITDA"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Hilton",
+      "target": "Management Agreement"
+    },
+    {
+      "relation": "owns_brand",
+      "weight": 1,
+      "source": "Hilton",
+      "target": "Waldorf Astoria"
+    },
+    {
+      "relation": "owns_brand",
+      "weight": 1,
+      "source": "Hilton",
+      "target": "Conrad"
+    },
+    {
+      "relation": "owns_brand",
+      "weight": 1,
+      "source": "Hilton",
+      "target": "Doubletree"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Hilton",
+      "target": "Lifestyle"
+    },
+    {
+      "relation": "owns_brand",
+      "weight": 1,
+      "source": "Hilton",
+      "target": "Hilton Honors"
+    },
+    {
+      "relation": "implements",
+      "weight": 1,
+      "source": "Hilton",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "measured_by",
+      "weight": 1,
+      "source": "Hilton",
+      "target": "ROIC"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "ADR",
+      "weight": 1,
+      "source": "Hilton",
+      "target": "Dynamic Pricing"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Dynamic Pricing,ADR",
+      "weight": 2,
+      "source": "Hilton",
+      "target": "Iot"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "ADR",
+      "weight": 1,
+      "source": "Hilton",
+      "target": "Leed"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott,REVPAR,Ihg,Luxury",
+      "weight": 7,
+      "source": "Hilton",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott,Dynamic Pricing,REVPAR,Digital Key",
+      "weight": 9,
+      "source": "Hilton",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Marriott,Ihg,Hilton Worldwide",
+      "weight": 5,
+      "source": "Hilton",
+      "target": "Mews"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Marriott,Mews,Ihg",
+      "weight": 6,
+      "source": "Hilton",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Cloudbeds,Marriott,Mews",
+      "weight": 7,
+      "source": "Hilton",
+      "target": "Oracle"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Oracle,Cloudbeds,Marriott",
+      "weight": 8,
+      "source": "Hilton",
+      "target": "Ideas"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Oracle,Cloudbeds,Marriott",
+      "weight": 9,
+      "source": "Hilton",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott,Resort,Ihg,Hilton Worldwide",
+      "weight": 5,
+      "source": "Hilton",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott,Resort,ADR,Ihg",
+      "weight": 7,
+      "source": "Hilton",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott,Loyalty Program,Ihg,Hilton Worldwide",
+      "weight": 5,
+      "source": "Hilton",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Hyatt",
+      "target": "DEBT-TO-EBITDA"
+    },
+    {
+      "relation": "implements",
+      "weight": 1,
+      "source": "Hyatt",
+      "target": "Asset-Light Model"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Hilton",
+      "weight": 1,
+      "source": "Hyatt",
+      "target": "Dynamic Pricing"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Hilton,Dynamic Pricing",
+      "weight": 2,
+      "source": "Hyatt",
+      "target": "Iot"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott,REVPAR,Hilton,Ihg",
+      "weight": 6,
+      "source": "Hyatt",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Hilton",
+      "weight": 1,
+      "source": "Hyatt",
+      "target": "Leed"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott,REVPAR,Hilton,Ihg",
+      "weight": 7,
+      "source": "Hyatt",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott,Dynamic Pricing,REVPAR,Digital Key",
+      "weight": 9,
+      "source": "Hyatt",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Marriott,Hilton,Ihg",
+      "weight": 5,
+      "source": "Hyatt",
+      "target": "Mews"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Marriott,Mews,Hilton",
+      "weight": 6,
+      "source": "Hyatt",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Cloudbeds,Marriott,Mews",
+      "weight": 7,
+      "source": "Hyatt",
+      "target": "Oracle"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Oracle,Cloudbeds,Marriott",
+      "weight": 8,
+      "source": "Hyatt",
+      "target": "Ideas"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Oracle,Cloudbeds,Marriott",
+      "weight": 9,
+      "source": "Hyatt",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott,Resort,Hilton,Ihg",
+      "weight": 5,
+      "source": "Hyatt",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott,Resort,Hilton,Ihg",
+      "weight": 6,
+      "source": "Hyatt",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Marriott,Loyalty Program,Hilton,Ihg",
+      "weight": 5,
+      "source": "Hyatt",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "DEBT-TO-EBITDA",
+      "target": "Asset-Light Model"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "DEBT-TO-EBITDA",
+      "target": "EBITDA"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "DEBT-TO-EBITDA",
+      "target": "ROIC"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "DEBT-TO-EBITDA",
+      "target": "GOPPAR"
+    },
+    {
+      "relation": "impacts",
+      "weight": 1,
+      "source": "Asset-Light Model",
+      "target": "EBITDA"
+    },
+    {
+      "relation": "impacts",
+      "weight": 1,
+      "source": "Asset-Light Model",
+      "target": "ROIC"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Dynamic Pricing",
+      "target": "Iot"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Dynamic Pricing",
+      "target": "Esg"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Dynamic Pricing",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Iot",
+      "target": "Esg"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Iot",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Iot",
+      "target": "Ai Concierge"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Iot",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Esg",
+      "target": "Leed"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "EBITDA",
+      "target": "Lifestyle"
+    },
+    {
+      "relation": "measured_by",
+      "weight": 1,
+      "source": "EBITDA",
+      "target": "Host Hotels"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 3,
+      "source": "EBITDA",
+      "target": "FFO"
+    },
+    {
+      "relation": "measured_by",
+      "weight": 1,
+      "source": "EBITDA",
+      "target": "Park Hotels"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "EBITDA",
+      "target": "Pebblebrook"
+    },
+    {
+      "relation": "measured_by",
+      "weight": 1,
+      "source": "EBITDA",
+      "target": "Rlj Lodging"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "EBITDA",
+      "target": "CAP RATE"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 2,
+      "source": "EBITDA",
+      "target": "ROIC"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "EBITDA",
+      "target": "GOPPAR"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "EBITDA",
+      "target": "TREVPAR"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "EBITDA",
+      "target": "EPS"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Lifestyle",
+      "target": "Hilton Honors"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Lifestyle",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "measured_by",
+      "weight": 1,
+      "source": "Host Hotels",
+      "target": "FFO"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,REVPAR",
+      "weight": 2,
+      "source": "Host Hotels",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,REVPAR",
+      "weight": 2,
+      "source": "Host Hotels",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,REVPAR,Digital Key",
+      "weight": 3,
+      "source": "Host Hotels",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management",
+      "weight": 1,
+      "source": "Host Hotels",
+      "target": "Mews"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Mews",
+      "weight": 2,
+      "source": "Host Hotels",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Cloudbeds,Mews",
+      "weight": 3,
+      "source": "Host Hotels",
+      "target": "Oracle"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Mews",
+      "weight": 4,
+      "source": "Host Hotels",
+      "target": "Ideas"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Mews,Ideas",
+      "weight": 5,
+      "source": "Host Hotels",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Resort",
+      "weight": 1,
+      "source": "Host Hotels",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,Resort",
+      "weight": 2,
+      "source": "Host Hotels",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Loyalty Program",
+      "weight": 1,
+      "source": "Host Hotels",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "measured_by",
+      "weight": 1,
+      "source": "FFO",
+      "target": "Park Hotels"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "FFO",
+      "target": "Pebblebrook"
+    },
+    {
+      "relation": "measured_by",
+      "weight": 1,
+      "source": "FFO",
+      "target": "Rlj Lodging"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "FFO",
+      "target": "CAP RATE"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Park Hotels",
+      "target": "Pebblebrook"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,REVPAR",
+      "weight": 2,
+      "source": "Park Hotels",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,REVPAR",
+      "weight": 2,
+      "source": "Park Hotels",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,REVPAR,Digital Key",
+      "weight": 3,
+      "source": "Park Hotels",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management",
+      "weight": 1,
+      "source": "Park Hotels",
+      "target": "Mews"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Mews",
+      "weight": 2,
+      "source": "Park Hotels",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Cloudbeds,Mews",
+      "weight": 3,
+      "source": "Park Hotels",
+      "target": "Oracle"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Mews",
+      "weight": 4,
+      "source": "Park Hotels",
+      "target": "Ideas"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Mews,Ideas",
+      "weight": 5,
+      "source": "Park Hotels",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Resort",
+      "weight": 1,
+      "source": "Park Hotels",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,Resort",
+      "weight": 2,
+      "source": "Park Hotels",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Loyalty Program",
+      "weight": 1,
+      "source": "Park Hotels",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Park Hotels,Luxury,REVPAR",
+      "weight": 3,
+      "source": "Pebblebrook",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Park Hotels,Luxury,REVPAR",
+      "weight": 3,
+      "source": "Pebblebrook",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Park Hotels,Luxury,REVPAR,Digital Key",
+      "weight": 4,
+      "source": "Pebblebrook",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Park Hotels,Revenue Management",
+      "weight": 2,
+      "source": "Pebblebrook",
+      "target": "Mews"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Park Hotels,Revenue Management,Mews",
+      "weight": 3,
+      "source": "Pebblebrook",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Park Hotels,Revenue Management,Cloudbeds,Mews",
+      "weight": 4,
+      "source": "Pebblebrook",
+      "target": "Oracle"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Mews,Park Hotels",
+      "weight": 5,
+      "source": "Pebblebrook",
+      "target": "Ideas"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Mews,Park Hotels",
+      "weight": 6,
+      "source": "Pebblebrook",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Park Hotels,Resort",
+      "weight": 2,
+      "source": "Pebblebrook",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Park Hotels,Luxury,Resort",
+      "weight": 3,
+      "source": "Pebblebrook",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Park Hotels,Loyalty Program",
+      "weight": 2,
+      "source": "Pebblebrook",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,REVPAR",
+      "weight": 2,
+      "source": "Rlj Lodging",
+      "target": "Loyalty Program"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,REVPAR",
+      "weight": 2,
+      "source": "Rlj Lodging",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,REVPAR,Digital Key",
+      "weight": 3,
+      "source": "Rlj Lodging",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management",
+      "weight": 1,
+      "source": "Rlj Lodging",
+      "target": "Mews"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Mews",
+      "weight": 2,
+      "source": "Rlj Lodging",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Cloudbeds,Mews",
+      "weight": 3,
+      "source": "Rlj Lodging",
+      "target": "Oracle"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Mews",
+      "weight": 4,
+      "source": "Rlj Lodging",
+      "target": "Ideas"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Oracle,Cloudbeds,Mews,Ideas",
+      "weight": 5,
+      "source": "Rlj Lodging",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Resort",
+      "weight": 1,
+      "source": "Rlj Lodging",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Luxury,Resort",
+      "weight": 2,
+      "source": "Rlj Lodging",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Loyalty Program",
+      "weight": 1,
+      "source": "Rlj Lodging",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "CAP RATE",
+      "target": "ROIC"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "CAP RATE",
+      "target": "GOPPAR"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "CAP RATE",
+      "target": "TREVPAR"
+    },
+    {
+      "relation": "impacts",
+      "weight": 1,
+      "source": "ROI",
+      "target": "Digital Key"
+    },
+    {
+      "relation": "impacts",
+      "weight": 1,
+      "source": "ROI",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Loyalty Program",
+      "target": "Hilton Honors"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Loyalty Program",
+      "target": "Marriott Bonvoy"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Loyalty Program",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Loyalty Program",
+      "target": "TREVPAR"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,REVPAR,Ihg,Luxury,Hilton Worldwide",
+      "weight": 5,
+      "source": "Loyalty Program",
+      "target": "Hyatt Hotels"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,REVPAR,Ihg,Luxury,Hyatt Hotels",
+      "weight": 6,
+      "source": "Loyalty Program",
+      "target": "Intercontinental"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "ROIC",
+      "target": "GOPPAR"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "ROIC",
+      "target": "TREVPAR"
+    },
+    {
+      "relation": "related_metric",
+      "weight": 1,
+      "source": "GOPPAR",
+      "target": "TREVPAR"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Waldorf Astoria",
+      "target": "Conrad"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Waldorf Astoria",
+      "target": "Doubletree"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Waldorf Astoria",
+      "target": "Embassy Suites"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Waldorf Astoria",
+      "target": "Hampton"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Waldorf Astoria",
+      "target": "Hilton Garden Inn"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Conrad",
+      "target": "Doubletree"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Conrad",
+      "target": "Embassy Suites"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Conrad",
+      "target": "Hampton"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Conrad",
+      "target": "Hilton Garden Inn"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Doubletree",
+      "target": "Embassy Suites"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Doubletree",
+      "target": "Hampton"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Doubletree",
+      "target": "Hilton Garden Inn"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Embassy Suites",
+      "target": "Hampton"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Embassy Suites",
+      "target": "Hilton Garden Inn"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Hampton",
+      "target": "Hilton Garden Inn"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Digital Key",
+      "target": "Ai Concierge"
+    },
+    {
+      "relation": "related_to",
+      "weight": 3,
+      "source": "Digital Key",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Digital Key",
+      "target": "Smart Room"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,REVPAR,Ihg,Luxury,Hilton Worldwide",
+      "weight": 5,
+      "source": "Digital Key",
+      "target": "Hyatt Hotels"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,REVPAR,Ihg,Luxury,Hyatt Hotels",
+      "weight": 6,
+      "source": "Digital Key",
+      "target": "Intercontinental"
+    },
+    {
+      "relation": "related_to",
+      "weight": 1,
+      "source": "Ai Concierge",
+      "target": "Revenue Management"
+    },
+    {
+      "relation": "implements",
+      "weight": 1,
+      "source": "Revenue Management",
+      "target": "Oracle"
+    },
+    {
+      "relation": "implements",
+      "weight": 1,
+      "source": "Revenue Management",
+      "target": "Mews"
+    },
+    {
+      "relation": "implements",
+      "weight": 1,
+      "source": "Revenue Management",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Revenue Management",
+      "target": "Ideas"
+    },
+    {
+      "relation": "associated_with",
+      "weight": 1,
+      "source": "Revenue Management",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,REVPAR,Digital Key,Ihg,Luxury",
+      "weight": 6,
+      "source": "Revenue Management",
+      "target": "Hyatt Hotels"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,REVPAR,Digital Key,Ihg,Luxury",
+      "weight": 7,
+      "source": "Revenue Management",
+      "target": "Intercontinental"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Hyatt Hotels",
+      "target": "Intercontinental"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Ihg,Revenue Management,Wyndham,Hilton Worldwide",
+      "weight": 4,
+      "source": "Hyatt Hotels",
+      "target": "Mews"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Mews,Ihg,Hilton Worldwide",
+      "weight": 5,
+      "source": "Hyatt Hotels",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Cloudbeds,Mews,Ihg",
+      "weight": 6,
+      "source": "Hyatt Hotels",
+      "target": "Oracle"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Oracle,Cloudbeds,Mews",
+      "weight": 7,
+      "source": "Hyatt Hotels",
+      "target": "Ideas"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Oracle,Cloudbeds,Mews",
+      "weight": 8,
+      "source": "Hyatt Hotels",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Ihg,Wyndham,Resort,Hilton Worldwide",
+      "weight": 4,
+      "source": "Hyatt Hotels",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Resort,Ihg,Luxury,Hilton Worldwide",
+      "weight": 5,
+      "source": "Hyatt Hotels",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Loyalty Program,Wyndham,Ihg,Hilton Worldwide",
+      "weight": 4,
+      "source": "Hyatt Hotels",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Ihg,Hyatt Hotels,Hilton Worldwide",
+      "weight": 5,
+      "source": "Intercontinental",
+      "target": "Mews"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Mews,Ihg,Hyatt Hotels",
+      "weight": 6,
+      "source": "Intercontinental",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Cloudbeds,Mews,Ihg",
+      "weight": 7,
+      "source": "Intercontinental",
+      "target": "Oracle"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Oracle,Cloudbeds,Mews",
+      "weight": 8,
+      "source": "Intercontinental",
+      "target": "Ideas"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Revenue Management,Wyndham,Oracle,Cloudbeds,Mews",
+      "weight": 9,
+      "source": "Intercontinental",
+      "target": "Duetto"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Resort,Ihg,Hyatt Hotels,Hilton Worldwide",
+      "weight": 5,
+      "source": "Intercontinental",
+      "target": "Coastal Breeze"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Resort,Ihg,Luxury,Hyatt Hotels",
+      "weight": 6,
+      "source": "Intercontinental",
+      "target": "Grand Horizon"
+    },
+    {
+      "relation": "cross_domain_connection",
+      "shared_entities": "Wyndham,Loyalty Program,Ihg,Hyatt Hotels,Hilton Worldwide",
+      "weight": 5,
+      "source": "Intercontinental",
+      "target": "Grand Rewards"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 2,
+      "source": "Mews",
+      "target": "Cloudbeds"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Mews",
+      "target": "Oracle"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Mews",
+      "target": "Ideas"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Mews",
+      "target": "Duetto"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Cloudbeds",
+      "target": "Oracle"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Cloudbeds",
+      "target": "Ideas"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Cloudbeds",
+      "target": "Duetto"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Oracle",
+      "target": "Ideas"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Oracle",
+      "target": "Duetto"
+    },
+    {
+      "relation": "competes_with",
+      "weight": 1,
+      "source": "Ideas",
+      "target": "Duetto"
+    }
+  ]
+}
